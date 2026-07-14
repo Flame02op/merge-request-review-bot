@@ -2,6 +2,8 @@
 
 A production-grade GitLab Merge Request review agent powered by **GitHub Copilot CLI**. It listens to GitLab webhooks, performs static analysis using multiple linters, and conducts deep AI-powered code reviews.
 
+![GitLab MR Review Agent](merge-request-review.jpg)
+
 ## Features
 
 - **Webhook Integration**: Automatically triggers on MR open/reopen events.
